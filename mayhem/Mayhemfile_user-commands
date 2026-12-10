@@ -1,0 +1,9 @@
+project: savantenvs/gz-sim
+target: user-commands
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/user-commands/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_user_commands
+    libfuzzer: true
+    timeout: 10

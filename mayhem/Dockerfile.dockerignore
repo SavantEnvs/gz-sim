@@ -1,0 +1,5 @@
+# Overrides upstream's root .dockerignore (which drops .git) for the commit-image build:
+# the image must carry the full repo incl. .git history. Only build outputs are dropped.
+.vscode
+build
+build_*

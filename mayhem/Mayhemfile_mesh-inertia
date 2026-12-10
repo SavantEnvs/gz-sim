@@ -1,0 +1,9 @@
+project: savantenvs/gz-sim
+target: mesh-inertia
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/mesh-inertia/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_mesh_inertia
+    libfuzzer: true
+    timeout: 10

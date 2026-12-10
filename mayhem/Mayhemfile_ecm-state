@@ -1,0 +1,9 @@
+project: savantenvs/gz-sim
+target: ecm-state
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/ecm-state/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_ecm_state
+    libfuzzer: true
+    timeout: 5

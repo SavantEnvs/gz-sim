@@ -1,0 +1,9 @@
+project: savantenvs/gz-sim
+target: log-playback
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/log-playback/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_log_playback
+    libfuzzer: true
+    timeout: 10

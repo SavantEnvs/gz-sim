@@ -1,0 +1,1 @@
+¹¶<?xml version='1.0'?><sdf version='1.11'><model name='m2'><link name='l'><collision name='c'><geometry><sphere><radius>1</radius></sphere></geometry></collision></link></model></sdf>2box
